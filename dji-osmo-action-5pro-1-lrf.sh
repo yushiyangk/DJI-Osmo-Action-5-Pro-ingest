@@ -11,7 +11,7 @@
 INPUT_DIR="Videos-source/oa5p"
 NAME="Yu Shiyang"
 OUTPUT_SUFFIX="_lowres"
-OUTPUT_EXTENSION=".MP4"
+OUTPUT_EXTENSION=".mp4"
 
 counter=0
 lrf_mv_strings=()
